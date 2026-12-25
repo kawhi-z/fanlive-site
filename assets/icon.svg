@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><defs>
+<linearGradient id="h" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6EE7F9"/><stop offset=".52" stop-color="#B794FF"/><stop offset="1" stop-color="#FFC6A8"/></linearGradient>
+<linearGradient id="h2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE3D3"/><stop offset=".5" stop-color="#D9C4FF"/><stop offset="1" stop-color="#8EF0FF"/></linearGradient>
+<radialGradient id="bg" cx=".5" cy=".38" r=".85"><stop offset="0" stop-color="#3A2A66"/><stop offset=".55" stop-color="#1D1533"/><stop offset="1" stop-color="#0E0B16"/></radialGradient>
+<linearGradient id="lbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DEBFA"/><stop offset=".5" stop-color="#B794FF"/><stop offset="1" stop-color="#FFBE9C"/></linearGradient>
+<filter id="g" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="34"/></filter>
+<filter id="s" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#2A1650" flood-opacity=".38"/></filter></defs><rect width="1024" height="1024" fill="url(#bg)"/>
+<g opacity=".6" filter="url(#g)"><circle cx="512" cy="510" r="290" fill="url(#h)"/></g>
+<path d="M512 200c-178 0-320 134-320 306 0 96 46 180 118 236l-20 96c-5 22 17 39 37 29l122-62c20 4 41 6 63 6 178 0 320-134 320-305S690 200 512 200z" fill="url(#h)"/>
+<path d="M512 226c-150 0-272 104-290 240 40-96 150-168 290-168s250 72 290 168c-18-136-140-240-290-240z" fill="#fff" opacity=".28"/>
+<path d="M404,412 C413.99,463.8 426.2,476.01 478,486 C426.2,495.99 413.99,508.2 404,560 C394.01,508.2 381.8,495.99 330,486 C381.8,476.01 394.01,463.8 404,412Z" fill="#1B1230"/><path d="M620,412 C629.99,463.8 642.2,476.01 694,486 C642.2,495.99 629.99,508.2 620,560 C610.01,508.2 597.8,495.99 546,486 C597.8,476.01 610.01,463.8 620,412Z" fill="#1B1230"/><path d="M418 618c22 44 56 66 94 66s72-22 94-66" fill="none" stroke="#1B1230" stroke-width="34" stroke-linecap="round"/></svg>
